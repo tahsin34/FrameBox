@@ -10,6 +10,40 @@ body {
   overflow-x: hidden;
 }
 
+main,
+body > div > div {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+
+a {
+  color: #F5B700;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button,
+.btn {
+  background-color: #E50914;
+  color: #FFFFFF;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+button:hover,
+.btn:hover {
+  background-color: #B80710;
+}
+
+/* ================= NAVBAR PART ================= */
 nav {
   display: flex;
   flex-wrap: wrap;
@@ -38,14 +72,58 @@ nav a.active {
   background-color: #E50914;
   color: #FFFFFF;
 }
-
-main,
-body > div > div {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 24px 20px;
+/* ================= HOME PART ================= */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(100vh - 120px);
+  padding: 2rem 0;
 }
 
+.brand-text {
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: -0.5px;
+  margin: 0 0 14px 0;
+}
+
+.brand-red {
+  color: #E50914;
+}
+
+.hero-subtitle {
+  color: #9CA3AF;
+  font-size: 1.1rem;
+  line-height: 1.65;
+  max-width: 580px;
+  margin: 0 0 2.5rem 0;
+}
+
+.home-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+  border-top: 1px solid #262830;
+  padding-top: 2rem;
+  max-width: 720px;
+}
+
+.feature-item h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #F3F4F6;
+  margin: 0 0 6px 0;
+}
+
+.feature-item p {
+  font-size: 0.9rem;
+  color: #8A8F9E;
+  line-height: 1.5;
+  margin: 0;
+}
+/* ================= MOVIES PART (SEARCH & CARDS) ================= */
 input[type="text"] {
   width: 100%;
   max-width: 480px;
@@ -133,32 +211,77 @@ input[type="text"]:focus {
   color: #9CA3AF;
 }
 
-button,
-.btn {
-  background-color: #E50914;
-  color: #FFFFFF;
-  border: none;
-  padding: 8px 14px;
-  border-radius: 8px;
+/* ================= ABOUT PART ================= */
+/* ================= ABOUT PART ================= */
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 120px);
+  padding: 2rem 1rem;
+}
+
+.about-content {
+  max-width: 620px;
+  width: 100%;
+  text-align: center;
+}
+
+.about-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
+}
+
+.about-title span {
+  color: #e50914;
+}
+
+.about-description {
+  color: #9ca3af;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin-bottom: 2.5rem;
+}
+
+.about-details {
+  border-top: 1px solid #262830;
+  padding-top: 0.5rem;
+  text-align: left;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid #1e1e26;
+}
+
+.detail-row:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  color: #8a8f9e;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.detail-value {
+  color: #f1f3f5;
+  font-size: 0.98rem;
   font-weight: 600;
-  cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
-button:hover,
-.btn:hover {
-  background-color: #B80710;
+.detail-value.highlight {
+  color: #f5c518;
 }
 
-a {
-  color: #F5B700;
-  text-decoration: none;
-}
 
-a:hover {
-  text-decoration: underline;
-}
-
+/* ================= MOBILE RESPONSIVE PART ================= */
 @media (max-width: 480px) {
   main,
   body > div > div {
