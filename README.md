@@ -7,9 +7,4 @@
 
 Course: CSE-2340 Software Development 1, IIUC, Autumn 2026
 
-## Run
 
-```
-npm install
-npm run dev
-```
