@@ -116,6 +116,11 @@ nav a.active {
   color: #F3F4F6;
   margin: 0 0 6px 0;
 }
+.movie-count {
+  color: #F5B700;
+  font-weight: 600;
+  margin: -1rem 0 2rem 0;
+}
 
 .feature-item p {
   font-size: 0.9rem;

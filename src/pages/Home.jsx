@@ -10,6 +10,7 @@ function Home() {
         Your personal space to organize, browse, and revisit your favorite
         movies—sorted effortlessly by genre, release year, and rating.
       </p>
+      <p className="movie-count">Total Movies in Collection: {items.length}</p>
 
       <div className="home-features">
         <div className="feature-item">
