@@ -4,7 +4,7 @@ import ItemCard from "../components/ItemCard";
 
 function Items() {
   const [searchText, setSearchText] = useState("");
-
+  
   const filteredItems = items.filter((movie) => {
     const query = searchText.toLowerCase();
     const movieName = movie.name.toLowerCase();
