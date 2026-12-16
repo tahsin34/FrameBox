@@ -1,5 +1,4 @@
 import { items } from "../data/items";
-
 function Home() {
   return (
     <div className="home-container">
