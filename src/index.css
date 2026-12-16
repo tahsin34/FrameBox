@@ -5,8 +5,8 @@
 body {
   margin: 0;
   font-family: "Inter", Arial, Helvetica, sans-serif;
-  background-color: #ffffff;
-  color: #0d0c22;
+  background-color: #0F0F12;
+  color: #F3F4F6;
   overflow-x: hidden;
 }
 
@@ -16,12 +16,12 @@ nav {
   align-items: center;
   gap: 10px;
   padding: 14px 24px;
-  background-color: #ffffff;
-  border-bottom: 1px solid #e7e7e9;
+  background-color: #16161C;
+  border-bottom: 1px solid #2A2A35;
 }
 
 nav a {
-  color: #0d0c22;
+  color: #D1D5DB;
   text-decoration: none;
   font-weight: 600;
   padding: 8px 14px;
@@ -30,12 +30,13 @@ nav a {
 }
 
 nav a:hover {
-  background-color: #f3f3f6;
+  background-color: #1E1E26;
+  color: #FFFFFF;
 }
 
 nav a.active {
-  background-color: #0d0c22;
-  color: #ffffff;
+  background-color: #E50914;
+  color: #FFFFFF;
 }
 
 main,
@@ -51,22 +52,22 @@ input[type="text"] {
   padding: 12px 18px;
   margin: 12px 0 24px 0;
   font-size: 15px;
-  background-color: #f3f3f6;
-  color: #0d0c22;
-  border: 1.5px solid #e7e7e9;
+  background-color: #1E1E26;
+  color: #F9FAFB;
+  border: 1.5px solid #2E2E3A;
   border-radius: 999px;
   outline: none;
   transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 input[type="text"]::placeholder {
-  color: #6e6d7a;
+  color: #9CA3AF;
 }
 
 input[type="text"]:focus {
-  background-color: #ffffff;
-  border-color: #ea4c89;
-  box-shadow: 0 0 0 4px rgba(234, 76, 137, 0.12);
+  background-color: #181820;
+  border-color: #E50914;
+  box-shadow: 0 0 0 4px rgba(229, 9, 20, 0.2);
 }
 
 .card-grid {
@@ -76,23 +77,23 @@ input[type="text"]:focus {
 }
 
 .card {
-  background-color: #111827;
-  color: #f9fafb;
-  border: 1px solid #1f2937;
+  background-color: #1E1E26;
+  color: #F9FAFB;
+  border: 1px solid #2E2E3A;
   border-radius: 12px;
   padding: 14px;
   overflow-wrap: break-word;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
   transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
 }
 
 .card:hover {
   transform: translateY(-4px);
-  border-color: #374151;
-  box-shadow: 0 16px 30px rgba(15, 23, 42, 0.24);
+  border-color: #E50914;
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.65);
 }
 
 .card img {
@@ -101,13 +102,13 @@ input[type="text"]:focus {
   object-fit: cover;
   border-radius: 8px;
   margin-bottom: 12px;
-  background-color: #1f2937;
+  background-color: #14141A;
 }
 
 .badge {
   display: inline-block;
-  background-color: rgba(255, 255, 255, 0.1);
-  color: #f3f4f6;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #E5E7EB;
   padding: 4px 9px;
   border-radius: 6px;
   font-size: 12px;
@@ -117,8 +118,8 @@ input[type="text"]:focus {
 }
 
 .rating-badge {
-  background-color: rgba(251, 191, 36, 0.16);
-  color: #fbbf24;
+  background-color: rgba(245, 183, 0, 0.16);
+  color: #F5B700;
 }
 
 .card-meta {
@@ -127,13 +128,30 @@ input[type="text"]:focus {
   justify-content: space-between;
   margin-top: 12px;
   padding-top: 10px;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid #2E2E3A;
   font-size: 13px;
-  color: #cbd5e1;
+  color: #9CA3AF;
+}
+
+button,
+.btn {
+  background-color: #E50914;
+  color: #FFFFFF;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+button:hover,
+.btn:hover {
+  background-color: #B80710;
 }
 
 a {
-  color: #2563eb;
+  color: #F5B700;
   text-decoration: none;
 }
 
